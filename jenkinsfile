@@ -1,0 +1,7 @@
+stages{
+stage('configuration'){
+steps{ configuration scm 
+}
+}
+stage('run'){
+step{
