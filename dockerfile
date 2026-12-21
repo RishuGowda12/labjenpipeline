@@ -4,3 +4,4 @@ RUN pip install --no-cache-dir flask
 COPY App.py .
 EXPOSE 5000
 CMD ["python", "App.py"]
+ 
